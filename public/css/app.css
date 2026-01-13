@@ -555,3 +555,187 @@ body {
     line-height: 1.8;
     color: #444;
 }
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px;
+    border: 1px solid #ccc;
+}
+
+button.btn {
+    padding: 10px 20px;
+    background: #000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 998;
+}
+
+.overlay.hien {
+    opacity: 1;
+    visibility: visible;
+}
+.gio-hang-body {
+    flex: 1;
+    overflow-y: auto;
+}
+.khung-gio-hang {
+    position: fixed;
+    top: 70px;   
+    right: -560px;
+    width: 360px;
+    height: calc(100% - 100px); 
+    background: #fff;
+    box-shadow: -4px 0 15px rgba(0,0,0,0.15);
+    padding: 16px;
+    transition: right 0.35s ease;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+}
+body.lock-scroll{overflow:hidden}
+.khung-gio-hang.hien {
+    right: 0;
+}
+.overlay.hien {
+    opacity: 1;
+    visibility: visible;
+}
+.gio-hang-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+.btn-dong {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+.gio-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.gio-item img {
+    width: 60px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.gio-item .ten {
+    font-weight: 500;
+    margin: 0;
+}
+.gio-tong {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    padding: 12px 0;
+    border-top: 1px solid #eee;
+}
+.gio-hang-footer{
+    border-top:1px solid #eee;
+    padding-top:12px;
+}
+.btn-xem{
+    display: block;
+    text-align: center;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+.cart-icon {
+    position: relative;
+}
+.cart-count {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background: red;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+.btn-xem {
+    border: 1px solid #000;
+    color: #000;
+}
+.gio-rong {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+}
+.cart-page{max-width:1100px;margin:40px auto;padding:0 20px}
+.cart-title{font-size:28px;margin-bottom:20px}
+.cart-empty{text-align:center;font-size:18px}
+.cart-wrapper{display:grid;grid-template-columns:2fr 1fr;gap:30px}
+.cart-table{width:100%;border-collapse:collapse}
+.cart-table th{border-bottom:2px solid #eee;text-align:left;padding:12px 8px}
+.cart-table td{border-bottom:1px solid #eee;padding:12px 8px;vertical-align:middle}
+.cart-product{display:flex;align-items:center;gap:12px}
+.cart-product img{width:70px;border-radius:6px}
+.cart-price{font-weight:600}
+.cart-summary{border:1px solid #eee;padding:20px;border-radius:8px;height:fit-content}
+.summary-row{display:flex;justify-content:space-between;font-size:18px;margin-bottom:20px}
+.btn-checkout{display:block;background:#000;color:#fff;text-align:center;padding:14px;border-radius:6px;text-decoration:none}
+.btn-checkout:hover{opacity:.9}
+
+.success-wrap{
+    min-height:70vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.success-box{
+    text-align:center;
+    max-width:420px;
+}
+.success-box .icon{
+    width:64px;
+    height:64px;
+    border-radius:50%;
+    border:2px solid #000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:32px;
+    margin:0 auto 20px;
+}
+.success-box h2{
+    margin-bottom:10px;
+}
+.success-box .order-code{
+    margin:15px 0;
+}
+.success-box .note{
+    color:#666;
+    font-size:14px;
+    margin-bottom:25px;
+}
+.btn-home{
+    display:inline-block;
+    padding:12px 30px;
+    border:1px solid #000;
+    text-decoration:none;
+    color:#000;
+}
+.btn-home:hover{
+    background:#000;
+    color:#fff;
+}
